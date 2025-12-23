@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MX MUSIC • Discord Music Bot</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --green:#00ff66;
+  --green2:#00cc55;
+  --dark:#050505;
+  --glass:rgba(255,255,255,.06);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI, system-ui;
+}
+
+body{
+  background:
+    radial-gradient(circle at top, rgba(0,255,102,.25), transparent 55%),
+    radial-gradient(circle at bottom, rgba(0,204,85,.2), transparent 55%),
+    var(--dark);
+  color:#fff;
+}
+
+/* NAVBAR */
+nav{
+  position:sticky;
+  top:0;
+  z-index:99;
+  background:rgba(0,0,0,.6);
+  backdrop-filter:blur(14px);
+  padding:14px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:900;
+  background:linear-gradient(45deg,var(--green),var(--green2));
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+nav a{
+  color:#ccc;
+  text-decoration:none;
+  margin-left:16px;
+  font-size:14px;
+}
+
+nav a:hover{color:#fff;}
+
+.invite{
+  padding:8px 14px;
+  border-radius:8px;
+  background:linear-gradient(45deg,var(--green),var(--green2));
+  color:black !important;
+  font-weight:800;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:60px 20px 45px;
+}
+
+.bot-icon{
+  width:130px;
+  height:130px;
+  border-radius:50%;
+  border:3px solid var(--green);
+  box-shadow:0 0 40px rgba(0,255,102,.8);
+  margin-bottom:18px;
+  animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+}
+
+.hero h1{
+  font-size:42px;
+  font-weight:900;
+}
+
+.hero span{
+  background:linear-gradient(45deg,var(--green),var(--green2));
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  max-width:600px;
+  margin:10px auto 0;
+  color:#b5b5b5;
+  font-size:15px;
+}
+
+/* BUTTONS */
+.buttons{margin-top:20px;}
+
+.btn{
+  display:inline-block;
+  padding:12px 22px;
+  margin:6px;
+  border-radius:12px;
+  font-weight:800;
+  text-decoration:none;
+  font-size:14px;
+}
+
+.btn-main{
+  background:linear-gradient(45deg,var(--green),var(--green2));
+  color:black;
+}
+
+.btn-outline{
+  border:1px solid rgba(0,255,102,.5);
+  color:var(--green);
+}
+
+/* SECTIONS */
+.section{
+  padding:45px 20px;
+  text-align:center;
+}
+
+.section h2{
+  font-size:28px;
+  margin-bottom:14px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:16px;
+  max-width:900px;
+  margin:auto;
+}
+
+.card{
+  background:var(--glass);
+  backdrop-filter:blur(12px);
+  padding:18px;
+  border-radius:14px;
+  border:1px solid rgba(0,255,102,.15);
+  font-size:14px;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 0 25px rgba(0,255,102,.5);
+}
+
+/* COMMANDS */
+.commands{
+  font-size:15px;
+  color:#ccc;
+}
+
+/* FOOTER */
+footer{
+  padding:16px;
+  text-align:center;
+  background:#020202;
+  color:#777;
+  font-size:13px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .hero h1{font-size:32px;}
+  nav{flex-direction:column;gap:10px;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">MX MUSIC</div>
+  <div>
+    <a href="#features">Features</a>
+    <a href="#commands">Commands</a>
+    <a href="https://discord.gg/JuQ2jewAUn">Support</a>
+    <a class="invite"
+      href="https://discord.com/oauth2/authorize?client_id=YOUR_BOT_ID&permissions=8&scope=bot%20applications.commands"
+      target="_blank">Invite Bot</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <!-- bot logo image -->
+  <img class="bot-icon" src="mxmusic.jpg" alt="Music Bot">
+  <h1>Best <span>Discord Music Bot</span></h1>
+  <p>High quality sound • 24/7 online • Fast & lag-free music experience</p>
+
+  <div class="buttons">
+    <a class="btn btn-main"
+       href="https://discord.com/oauth2/authorize?client_id=1450589912582852719&permissions=8&integration_type=0&scope=bot+applications.commands"
+       target="_blank">➕ Add to Discord</a>
+    <a class="btn btn-outline" href="#commands">View Commands</a>
+  </div>
+</section>
+
+<section id="features" class="section">
+  <h2>✨ Features</h2>
+  <div class="cards">
+    <div class="card">🎶 YouTube, Spotify, SoundCloud</div>
+    <div class="card">🚀 Fast & Smooth Playback</div>
+    <div class="card">🔁 AutoPlay & Queue</div>
+    <div class="card">🕒 24/7 Online</div>
+  </div>
+</section>
+
+<section id="commands" class="section">
+  <h2>⚡ Commands</h2>
+  <p class="commands">
+    /play  /pause  /resume  /skip  /queue  /loop  /stop  /autoplay
+  </p>
+</section>
+
+<section id="support" class="section">
+  <h2>Support</h2>
+  <p>Join our support server if you need help.</p>
+  <a class="btn btn-main" href="https://discord.gg/JuQ2jewAUn">Join Support Server</a>
+</section>
+
+<footer>
+  © 2025 MIRAJ XHEAT • Developed by Miraj Xheat
+</footer>
+
+</body>
+</html>
